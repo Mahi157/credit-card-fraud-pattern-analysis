@@ -11,3 +11,4 @@ Checkpoint 10: refactor(pipeline): refine timestamp parsing across midnight boun
 Checkpoint 11: test(rules): verify precision and recall edge cases on filtered slices - Verified
 Checkpoint 12: perf(sql): optimize partition ordering for 10-minute velocity window - Verified
 Checkpoint 13: style(bi): align KPI callout cards and slate-navy container contrast - Verified
+Checkpoint 14: docs(readme): reconcile verified sample metrics across Python, SQL, and Power BI - Verified
