@@ -14,3 +14,4 @@ Checkpoint 13: style(bi): align KPI callout cards and slate-navy container contr
 Checkpoint 14: docs(readme): reconcile verified sample metrics across Python, SQL, and Power BI - Verified
 Checkpoint 15: fix(pipeline): guard against null merchant categories before rule scoring - Verified
 Checkpoint 16: feat(sql): validate interval boundary condition in velocity reporting view - Verified
+Checkpoint 17: test(data): verify deterministic seed output schema and row counts - Verified
