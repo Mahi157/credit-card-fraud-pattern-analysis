@@ -25,3 +25,4 @@ Checkpoint 24: docs(readme): reconcile verified sample metrics across Python, SQ
 Checkpoint 25: fix(pipeline): guard against null merchant categories before rule scoring - Verified
 Checkpoint 26: feat(sql): validate interval boundary condition in velocity reporting view - Verified
 Checkpoint 27: test(data): verify deterministic seed output schema and row counts - Verified
+Checkpoint 28: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
