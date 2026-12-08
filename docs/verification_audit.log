@@ -19,3 +19,4 @@ Checkpoint 18: style(bi): refine smooth dual-line interpolation for hourly fraud
 Checkpoint 19: chore(audit): verify star-schema foreign key integrity across staging tables - Verified
 Checkpoint 20: refactor(pipeline): refine timestamp parsing across midnight boundary - Verified
 Checkpoint 21: test(rules): verify precision and recall edge cases on filtered slices - Verified
+Checkpoint 22: perf(sql): optimize partition ordering for 10-minute velocity window - Verified
