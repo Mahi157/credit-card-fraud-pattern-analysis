@@ -42,3 +42,4 @@ Checkpoint 41: test(rules): verify precision and recall edge cases on filtered s
 Checkpoint 42: perf(sql): optimize partition ordering for 10-minute velocity window - Verified
 Checkpoint 43: style(bi): align KPI callout cards and slate-navy container contrast - Verified
 Checkpoint 44: docs(readme): reconcile verified sample metrics across Python, SQL, and Power BI - Verified
+Checkpoint 45: fix(pipeline): guard against null merchant categories before rule scoring - Verified
