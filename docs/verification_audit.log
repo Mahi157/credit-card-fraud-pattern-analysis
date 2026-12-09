@@ -37,3 +37,4 @@ Checkpoint 36: feat(sql): validate interval boundary condition in velocity repor
 Checkpoint 37: test(data): verify deterministic seed output schema and row counts - Verified
 Checkpoint 38: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
 Checkpoint 39: chore(audit): verify star-schema foreign key integrity across staging tables - Verified
+Checkpoint 40: refactor(pipeline): refine timestamp parsing across midnight boundary - Verified
