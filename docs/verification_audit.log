@@ -73,3 +73,4 @@ Checkpoint 72: perf(sql): optimize partition ordering for 10-minute velocity win
 Checkpoint 73: style(bi): align KPI callout cards and slate-navy container contrast - Verified
 Checkpoint 74: docs(readme): reconcile verified sample metrics across Python, SQL, and Power BI - Verified
 Checkpoint 75: fix(pipeline): guard against null merchant categories before rule scoring - Verified
+Checkpoint 76: feat(sql): validate interval boundary condition in velocity reporting view - Verified
