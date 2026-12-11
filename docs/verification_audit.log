@@ -87,3 +87,4 @@ Checkpoint 86: feat(sql): validate interval boundary condition in velocity repor
 Checkpoint 87: test(data): verify deterministic seed output schema and row counts - Verified
 Checkpoint 88: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
 Checkpoint 89: chore(audit): verify star-schema foreign key integrity across staging tables - Verified
+Checkpoint 90: refactor(pipeline): refine timestamp parsing across midnight boundary - Verified
