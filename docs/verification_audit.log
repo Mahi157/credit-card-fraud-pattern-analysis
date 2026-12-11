@@ -86,3 +86,4 @@ Checkpoint 85: fix(pipeline): guard against null merchant categories before rule
 Checkpoint 86: feat(sql): validate interval boundary condition in velocity reporting view - Verified
 Checkpoint 87: test(data): verify deterministic seed output schema and row counts - Verified
 Checkpoint 88: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
+Checkpoint 89: chore(audit): verify star-schema foreign key integrity across staging tables - Verified
