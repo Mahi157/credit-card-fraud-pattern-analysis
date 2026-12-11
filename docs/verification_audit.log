@@ -95,3 +95,4 @@ Checkpoint 94: docs(readme): reconcile verified sample metrics across Python, SQ
 Checkpoint 95: fix(pipeline): guard against null merchant categories before rule scoring - Verified
 Checkpoint 96: feat(sql): validate interval boundary condition in velocity reporting view - Verified
 Checkpoint 97: test(data): verify deterministic seed output schema and row counts - Verified
+Checkpoint 98: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
