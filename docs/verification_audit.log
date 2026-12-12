@@ -107,3 +107,4 @@ Checkpoint 106: feat(sql): validate interval boundary condition in velocity repo
 Checkpoint 107: test(data): verify deterministic seed output schema and row counts - Verified
 Checkpoint 108: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
 Checkpoint 109: chore(audit): verify star-schema foreign key integrity across staging tables - Verified
+Checkpoint 110: refactor(pipeline): refine timestamp parsing across midnight boundary - Verified
