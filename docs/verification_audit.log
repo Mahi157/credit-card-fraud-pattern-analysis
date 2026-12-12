@@ -118,3 +118,4 @@ Checkpoint 117: test(data): verify deterministic seed output schema and row coun
 Checkpoint 118: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
 Checkpoint 119: chore(audit): verify star-schema foreign key integrity across staging tables - Verified
 Checkpoint 120: refactor(pipeline): refine timestamp parsing across midnight boundary - Verified
+Checkpoint 121: test(rules): verify precision and recall edge cases on filtered slices - Verified
