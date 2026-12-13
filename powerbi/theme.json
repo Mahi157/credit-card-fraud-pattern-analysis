@@ -1,0 +1,29 @@
+{
+  "name": "FraudShieldPro",
+  "dataColors": ["#38BDF8", "#A855F7", "#F87171", "#3B82F6", "#10B981", "#64748B"],
+  "background": "#121726",
+  "foreground": "#E2E8F0",
+  "tableAccent": "#38BDF8",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1E263D" } }, "transparency": 0 }],
+        "border": [{ "show": false }],
+        "visualHeader": [{ "background": { "solid": { "color": "#1E263D" } }, "foreground": { "solid": { "color": "#94A3B8" } } }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 11 }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#94A3B8" } } }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#94A3B8" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#CBD5E1" } } }],
+        "labels": [{ "color": { "solid": { "color": "#E2E8F0" } } }]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "fillCustom": [{ "fillColor": { "solid": { "color": "#1E263D" } }, "transparency": 0 }],
+        "outline": [{ "show": false }],
+        "value": [{ "fontColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 24 }],
+        "label": [{ "fontColor": { "solid": { "color": "#94A3B8" } }, "fontSize": 10 }]
+      }
+    }
+  }
+}
