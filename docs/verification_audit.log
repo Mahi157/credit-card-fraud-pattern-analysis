@@ -152,3 +152,4 @@ Checkpoint 151: test(rules): verify precision and recall edge cases on filtered 
 Checkpoint 152: perf(sql): optimize partition ordering for 10-minute velocity window - Verified
 Checkpoint 153: style(bi): align KPI callout cards and slate-navy container contrast - Verified
 Checkpoint 154: docs(readme): reconcile verified sample metrics across Python, SQL, and Power BI - Verified
+Checkpoint 155: fix(pipeline): guard against null merchant categories before rule scoring - Verified
