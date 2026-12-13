@@ -129,3 +129,4 @@ Checkpoint 128: style(bi): refine smooth dual-line interpolation for hourly frau
 Checkpoint 129: chore(audit): verify star-schema foreign key integrity across staging tables - Verified
 Checkpoint 130: refactor(pipeline): refine timestamp parsing across midnight boundary - Verified
 Checkpoint 131: test(rules): verify precision and recall edge cases on filtered slices - Verified
+Checkpoint 132: perf(sql): optimize partition ordering for 10-minute velocity window - Verified
