@@ -141,3 +141,4 @@ Checkpoint 140: refactor(pipeline): refine timestamp parsing across midnight bou
 Checkpoint 141: test(rules): verify precision and recall edge cases on filtered slices - Verified
 Checkpoint 142: perf(sql): optimize partition ordering for 10-minute velocity window - Verified
 Checkpoint 143: style(bi): align KPI callout cards and slate-navy container contrast - Verified
+Checkpoint 144: docs(readme): reconcile verified sample metrics across Python, SQL, and Power BI - Verified
