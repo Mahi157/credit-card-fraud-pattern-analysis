@@ -156,3 +156,4 @@ Checkpoint 155: fix(pipeline): guard against null merchant categories before rul
 Checkpoint 156: feat(sql): validate interval boundary condition in velocity reporting view - Verified
 Checkpoint 157: test(data): verify deterministic seed output schema and row counts - Verified
 Checkpoint 158: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
+Checkpoint 159: chore(audit): verify star-schema foreign key integrity across staging tables - Verified
