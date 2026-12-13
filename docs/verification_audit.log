@@ -135,3 +135,4 @@ Checkpoint 134: docs(readme): reconcile verified sample metrics across Python, S
 Checkpoint 135: fix(pipeline): guard against null merchant categories before rule scoring - Verified
 Checkpoint 136: feat(sql): validate interval boundary condition in velocity reporting view - Verified
 Checkpoint 137: test(data): verify deterministic seed output schema and row counts - Verified
+Checkpoint 138: style(bi): refine smooth dual-line interpolation for hourly fraud trend - Verified
