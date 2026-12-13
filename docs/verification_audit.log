@@ -131,3 +131,4 @@ Checkpoint 130: refactor(pipeline): refine timestamp parsing across midnight bou
 Checkpoint 131: test(rules): verify precision and recall edge cases on filtered slices - Verified
 Checkpoint 132: perf(sql): optimize partition ordering for 10-minute velocity window - Verified
 Checkpoint 133: style(bi): align KPI callout cards and slate-navy container contrast - Verified
+Checkpoint 134: docs(readme): reconcile verified sample metrics across Python, SQL, and Power BI - Verified
